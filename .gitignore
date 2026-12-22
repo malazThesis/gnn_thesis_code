@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+runs/
+logs/
+pyg-data/
+synthetic_data/
+realworld_data/
+*.pt
+*.out
+*.err

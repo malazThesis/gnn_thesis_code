@@ -218,4 +218,3 @@ done
 - `_pct` denotes percent and `_pp` denotes percentage points. Accuracy uses the test score at the best validation checkpoint. Some chapters also write supporting CSVs to `runs/tables/`.
 - If a run is incomplete, inspect its Slurm log. After the array stops, move only the failed `runs/<job>/<row>` directory without a `DONE` file aside. Fix the cause and resubmit that job. The wrapper skips completed rows and refuses to overwrite partial ones.
 
----
